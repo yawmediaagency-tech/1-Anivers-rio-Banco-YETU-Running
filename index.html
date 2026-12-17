@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Banco YETU Running · 1.º Aniversário · Inscrições esgotadas</title>
 <meta name="claude:search" content="Site de inscrição da corrida do 1.º aniversário do grupo Banco YETU Running, a 23 de Janeiro de 2027 no Porto de Luanda, com caminhada de 5 km e corrida de 10 km. Mostra o atleta do cartaz com faixas diagonais verdes e creme, um mapa 3D animado que desenha o percurso junto à baía, a inscrição com dorsal e medalha e a jersey como extra opcional, e um formulário com primeiro e último nome, escolha da modalidade, total que se actualiza, tamanho da jersey de XS a 3XL e dados de pagamento por IBAN no NET YETU ou Multicaixa Express. Página de evento desportivo ao estilo de inscrição em corrida.">
-<meta name="description" content="Corrida do 1.º aniversário do Banco YETU Running · 23 de Janeiro de 2027 · Porto de Luanda. Caminhada 5 km ou corrida 10 km. Inscrições esgotadas.">
+<meta name="description" content="Corrida do 1.º aniversário do Banco YETU Running · 23 de Janeiro de 2027 · Porto de Luanda. Caminhada 5 km ou corrida 10 km. Inscrições esgotadas, com fila de espera.">
 <meta name="theme-color" content="#005E4A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Banco YETU Running">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:url" content="https://banco-yetu-running.netlify.app/">
 <meta property="og:title" content="Banco YETU Running · 1.º Aniversário · Inscrições esgotadas">
-<meta property="og:description" content="23 Jan 2027 · Porto de Luanda. Caminhada 5 km ou corrida 10 km. Inscrições esgotadas.">
+<meta property="og:description" content="23 Jan 2027 · Porto de Luanda. Caminhada 5 km ou corrida 10 km. Inscrições esgotadas, com fila de espera.">
 <meta property="og:image" content="https://banco-yetu-running.netlify.app/og-esgotadas.jpg">
 <meta property="og:image:secure_url" content="https://banco-yetu-running.netlify.app/og-esgotadas.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -46,7 +46,6 @@ h1,h2,h3,p{margin:0}button,input{font:inherit}a{color:inherit}
 
 <style>
 .sold{padding:11px 18px;background:var(--cream);color:var(--gx);text-align:center;font-weight:800;font-size:17px;line-height:1.3}
-@media(min-width:961px){.sold{display:none}}
 .hd{position:sticky;top:0;z-index:20;background:rgba(0,61,48,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
 .hd .wrap{height:68px;display:flex;align-items:center;gap:28px}
 .hd .logo{height:28px}
@@ -56,8 +55,6 @@ h1,h2,h3,p{margin:0}button,input{font:inherit}a{color:inherit}
 .btn:hover{transform:translateY(-1px)}
 .btn.gold{background:var(--gold);color:#fff}.btn.gold:hover{background:#978957}
 .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}.btn.ghost:hover{box-shadow:inset 0 0 0 2px #fff}
-.btn.off,.btn.off:hover{background:#fff;color:var(--gx);cursor:default;transform:none}
-@media(max-width:420px){.acts .btn.off{flex:1 0 100%}}
 .hd .btn{height:42px;padding:0 20px;font-size:15px}
 @media(max-width:760px){.hd nav{display:none}.hd .btn{margin-left:auto;height:40px;padding:0 16px}.hd .logo{height:24px}}
 </style>
@@ -66,7 +63,7 @@ h1,h2,h3,p{margin:0}button,input{font:inherit}a{color:inherit}
   <div class="wrap">
     <span class="logo" role="img" aria-label="Banco YETU"></span>
     <nav aria-label="Secções"><a href="#percurso">Percurso</a><a href="#kit">Kit</a><a href="#inscricao">Inscrição</a></nav>
-    <a class="btn gold" href="#inscricao">A minha inscrição</a>
+    <a class="btn gold" href="#inscricao">Fila de espera</a>
   </div>
 </header>
 
@@ -127,7 +124,7 @@ h1,h2,h3,p{margin:0}button,input{font:inherit}a{color:inherit}
           <div class="mods"><span class="w">Caminhada <b>5 km</b></span><span class="r">Corrida <b>10 km</b></span></div>
         </div>
       </div>
-      <div class="acts"><span class="btn off">Inscrições esgotadas</span><a class="btn ghost" href="#percurso">Ver o percurso</a></div>
+      <div class="acts"><a class="btn gold" href="#inscricao">Entrar na fila de espera</a><a class="btn ghost" href="#percurso">Ver o percurso</a></div>
     </div>
   </div>
 </section>
@@ -198,7 +195,7 @@ h1,h2,h3,p{margin:0}button,input{font:inherit}a{color:inherit}
           <p>Banco YETU Running</p>
         </div>
         <div class="pill" id="pill" style="opacity:0"><b id="pillT">Corrida 10 km</b><span class="bar"><i id="pillBar"></i></span></div>
-        <button class="cta" id="cta" type="button" style="opacity:0">A minha inscrição <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v11M4.5 10 9 14.5 13.5 10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="cta" id="cta" type="button" style="opacity:0">Entrar na fila de espera <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v11M4.5 10 9 14.5 13.5 10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <button class="ctrl" id="ctrl" type="button" aria-label="Pausar animação"><svg width="16" height="16" viewBox="0 0 16 16" id="ctrlIco" aria-hidden="true"></svg></button>
       </div>
     </div>
@@ -306,6 +303,11 @@ h1,h2,h3,p{margin:0}button,input{font:inherit}a{color:inherit}
 .steps li b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px}
 .card{background:#fff;border-radius:24px;padding:30px;box-shadow:0 40px 80px -40px rgba(0,61,48,.45),0 0 0 1px rgba(0,61,48,.06)}
 @media(max-width:520px){.card{padding:22px 18px;border-radius:20px}}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin-bottom:22px;border-radius:999px;background:var(--cream)}
+.seg button{height:44px;padding:0 6px;border:0;border-radius:999px;background:none;color:var(--g);font-weight:800;font-size:15px;cursor:pointer;transition:background .15s}
+.seg button[aria-pressed=true]{background:var(--g);color:#fff}
+@media(max-width:360px){.seg button{padding:0;font-size:13px;letter-spacing:-.02em}}
+.hp{display:block;margin-top:5px;font-size:13px;color:var(--mut)}
 .f{display:flex;flex-direction:column;gap:18px}
 .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
 @media(max-width:420px){.row{grid-template-columns:minmax(0,1fr)}}
@@ -397,11 +399,12 @@ fieldset{border:0;margin:0;padding:0}
 .lk{justify-self:center;align-self:center;min-height:44px;padding:0 12px;border:0;background:none;color:var(--g);font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .lk:hover{color:#00553F}
 .rec{display:grid;gap:18px}
-.rec h3{font-size:28px;font-weight:900;letter-spacing:-.02em;line-height:1.1}
-.rec p{margin-top:-8px;color:var(--mut)}
+.rec p{color:var(--mut)}
 .sec2{height:50px;padding:0 20px;border:1.5px solid var(--g);border-radius:999px;background:#fff;color:var(--g);font-weight:800;font-size:15px;cursor:pointer;transition:all .15s}
 .sec2:hover{background:#EEF6F2}.sec2:disabled{border-color:var(--line);color:#8A9893;background:#fff;cursor:default}
 .st{justify-self:start;align-self:flex-start;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:800;background:#FBE7B5;color:#5E4A10}
+.st.q{background:var(--cream);color:var(--gx)}
+.q .tbib .tp{background:var(--gold)}.q .tbib .tp .logo{display:none}.q .tbib .bt{background:var(--g)}
 .st.ok{background:#CDEFDC;color:#00553F}
 .msg{font-size:14px;font-weight:600;color:var(--g)}.msg:empty{display:none}.msg.bad{color:#B33A26}
 </style>
@@ -409,14 +412,21 @@ fieldset{border:0;margin:0;padding:0}
   <div class="wrap rg">
     <div class="intro2">
       <h2 id="tReg">Inscrições <i>esgotadas</i></h2>
-      <p>Todos os lugares da corrida já foram preenchidos. Obrigado a quem se inscreveu.</p>
+      <p>Todos os lugares da corrida já foram preenchidos. Entra na fila de espera, para o caso de surgir uma vaga.</p>
+      <ol class="steps">
+        <li><b>1</b>Preenches os teus dados e recebes o teu número</li>
+        <li><b>2</b>Se surgir uma vaga, avisamos-te por WhatsApp, por ordem</li>
+        <li><b>3</b>Só pagas quando tiveres a vaga</li>
+      </ol>
     </div>
     <div class="card" id="card">
-      <form class="f" id="form" novalidate hidden>
+      <div class="seg" id="seg"><button id="segF" type="button" aria-pressed="true">Entrar na fila</button><button id="segR" type="button" aria-pressed="false">Já me inscrevi</button></div>
+      <form class="f" id="form" novalidate>
         <div class="row">
           <div><label class="l" for="fn">Primeiro nome</label><input class="in" id="fn" name="fn" autocomplete="given-name" maxlength="40" required><span class="err" id="eFn"></span></div>
           <div><label class="l" for="ln">Último nome</label><input class="in" id="ln" name="ln" autocomplete="family-name" maxlength="40" required><span class="err" id="eLn"></span></div>
         </div>
+        <div><label class="l" for="tl">Número de WhatsApp</label><input class="in" id="tl" name="tl" type="tel" autocomplete="tel" maxlength="20" aria-describedby="hTl" required><span class="err" id="eTl"></span><span class="hp" id="hTl">Só para te avisarmos se surgir uma vaga.</span></div>
         <fieldset>
           <legend class="legend">Modalidade</legend>
           <div class="opts">
@@ -437,18 +447,16 @@ fieldset{border:0;margin:0;padding:0}
             </div>
           </div>
         </fieldset>
-        <div class="sum"><span class="a">Total a pagar<b id="sumItems">Inscrição + dorsal + medalha</b></span><span class="v" id="sumV">13.000 Kz</span></div>
+        <div class="sum"><span class="a">A pagar só se tiveres vaga<b id="sumItems">Inscrição + dorsal + medalha</b></span><span class="v" id="sumV">13.000 Kz</span></div>
         <div class="rules">
-          <p><b>Confirma bem os teus dados.</b> Só podes fazer uma inscrição neste dispositivo. Depois, só podes mudar o tamanho da jersey.</p>
-          <p><b>O comprovativo é obrigatório.</b> A seguir recebes os dados para pagar, por IBAN no NET YETU ou por Multicaixa Express. Depois de pagares, envia o comprovativo ao Hélquio por WhatsApp. Sem ele, a inscrição não é válida.</p>
+          <p><b>Não pagues agora.</b> Só pagas se surgir uma vaga para ti. Nessa altura, esta página mostra-te os dados de pagamento.</p>
+          <p><b>Confirma bem os teus dados.</b> Só podes entrar na fila uma vez neste dispositivo. Depois, só podes mudar o tamanho da jersey.</p>
         </div>
-        <button class="go" id="go" type="submit">Confirmar inscrição</button>
+        <button class="go" id="go" type="submit">Entrar na fila de espera</button>
         <p class="note" id="note" role="status"></p>
-        <button class="lk" id="recT" type="button" aria-expanded="false" aria-controls="rec">Já me inscrevi, abrir inscrição</button>
       </form>
-      <form class="rec" id="rec" novalidate>
-        <h3>Já te inscreveste?</h3>
-        <p>Abre a tua inscrição com o código que recebeste, para veres o estado ou mudares o tamanho da jersey.</p>
+      <form class="rec" id="rec" novalidate hidden>
+        <p>Com o código que recebeste, vês o estado da tua inscrição ou do teu lugar na fila e podes mudar o tamanho da jersey.</p>
         <div class="row">
           <div><label class="l" for="rc">Código</label><input class="in" id="rc" name="rc" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="8" placeholder="YR-"></div>
           <div><label class="l" for="rn">Último nome</label><input class="in" id="rn" name="rn" autocomplete="family-name" maxlength="40"></div>
@@ -462,10 +470,10 @@ fieldset{border:0;margin:0;padding:0}
         <h3 id="okT">Inscrição pendente</h3>
         <p class="sub" id="okS"></p>
         <div class="tbib">
-          <div class="tp"><span class="logo"></span>RUNNING</div>
+          <div class="tp"><span class="logo"></span><span id="okTp">RUNNING</span></div>
           <div class="nb" id="okC"></div>
           <div class="nm" id="okN"></div>
-          <div class="bt"><span id="okK"></span><span>23 Jan 2027 · Porto de Luanda</span></div>
+          <div class="bt"><span id="okK"></span><span id="okD">23 Jan 2027 · Porto de Luanda</span></div>
         </div>
         <p class="kitl" id="okKit"></p>
         <div class="pay" id="pay" aria-labelledby="payT">
@@ -535,7 +543,7 @@ const chosen = () => KEYS.filter(k => sel[k]).map(k => k === "jersey" && sel.siz
 function render() {
   const t = kz(total());
   $("kitTot").textContent = t; $("sumV").textContent = t; $("sumItems").textContent = chosen();
-  const go = $("go"); if (!go.disabled) go.textContent = `Confirmar inscrição · ${t}`;
+  const go = $("go"); if (!go.disabled) go.textContent = "Entrar na fila de espera";
   document.querySelectorAll(".add").forEach(b => { const on = sel[b.dataset.k]; b.setAttribute("aria-pressed", on); b.textContent = on ? "Adicionado" : "Adicionar"; b.closest(".tile").classList.toggle("sel", on); });
   $("xJ").checked = sel.jersey; $("sizes").hidden = !sel.jersey; if (!sel.jersey) $("eSz").textContent = "";
   $("stack").innerHTML = KEYS.map(k => `<i style="width:${PRICE[k] / FULL * 100}%;background:${COL[k]};opacity:${sel[k] ? 1 : .22}"></i>`).join("");
@@ -549,7 +557,7 @@ document.querySelectorAll("input[name=sz]").forEach(r => r.addEventListener("cha
 const form = $("form"), fn = $("fn"), ln = $("ln"), note = $("note");
 const live = !!(CONFIG.supabaseUrl && CONFIG.supabaseAnonKey);
 if (!live) { note.className = "note warn"; note.textContent = "Pré-visualização: as inscrições ainda não estão a ser gravadas."; }
-else note.textContent = "Recebes o teu código de inscrição logo a seguir.";
+else note.textContent = "Recebes o teu número na fila logo a seguir.";
 const NAME = /^[\p{L}][\p{L}'’ .-]{0,39}$/u;
 const LOW = new Set(["de", "da", "do", "das", "dos", "e"]);
 const tidy = s => s.trim().replace(/\s+/g, " ").split(" ").map((w, i, all) => all.length > 1 && LOW.has(w.toLowerCase()) ? w.toLowerCase() : w.replace(/(^|-)(\p{L})/gu, (m, a, b) => a + b.toUpperCase())).join(" ");
@@ -557,6 +565,13 @@ function check(el, err, msg) {
   const v = tidy(el.value); const bad = !NAME.test(v);
   el.setAttribute("aria-invalid", bad); $(err).textContent = bad ? msg : ""; return bad ? null : v;
 }
+// aceita 9XX XXX XXX ou um número internacional; envia só os algarismos e o +
+const tl = $("tl");
+function checkTel() {
+  const d = tl.value.replace(/[\s().-]/g, "").replace(/^00/, "+"), good = /^(9\d{8}|\+?\d{10,15})$/.test(d);
+  tl.setAttribute("aria-invalid", !good); $("eTl").textContent = good ? "" : "Escreve o teu número de WhatsApp, com 9 algarismos."; return good ? d : null;
+}
+tl.addEventListener("blur", () => tl.value && checkTel());
 fn.addEventListener("blur", () => fn.value && check(fn, "eFn", "Escreve o teu primeiro nome."));
 ln.addEventListener("blur", () => ln.value && check(ln, "eLn", "Escreve o teu último nome."));
 document.querySelectorAll("input[name=km]").forEach(r => r.addEventListener("change", () => { $("eKm").textContent = ""; }));
@@ -586,30 +601,33 @@ async function rpc(name, body) {
 const MOD = { 5: "Caminhada 5 km", 10: "Corrida 10 km" };
 form.addEventListener("submit", async e => {
   e.preventDefault();
-  const a = check(fn, "eFn", "Escreve o teu primeiro nome."), b = check(ln, "eLn", "Escreve o teu último nome.");
+  const a = check(fn, "eFn", "Escreve o teu primeiro nome."), b = check(ln, "eLn", "Escreve o teu último nome."), w = checkTel();
   const k = form.querySelector("input[name=km]:checked");
   $("eKm").textContent = k ? "" : "Escolhe a caminhada de 5 km ou a corrida de 10 km.";
   const noSize = sel.jersey && !sel.size;
   $("eSz").textContent = noSize ? "Escolhe o tamanho da jersey." : "";
-  if (!a) { fn.focus(); return; } if (!b) { ln.focus(); return; } if (!k) { $("k5").focus(); return; } if (noSize) { $("sXS").focus(); return; }
+  if (!a) { fn.focus(); return; } if (!b) { ln.focus(); return; } if (!w) { tl.focus(); return; } if (!k) { $("k5").focus(); return; } if (noSize) { $("sXS").focus(); return; }
   const go = $("go"); go.disabled = true; go.textContent = "A enviar…"; note.className = "note"; note.textContent = "";
   try {
     showOk(live
-      ? await rpc("inscrever", { p_dispositivo: ensureDevice(), p_primeiro_nome: a, p_ultimo_nome: b, p_distancia_km: +k.value, p_tamanho_jersey: sel.jersey ? sel.size : null })
-      : { codigo: "YR-TESTE", primeiro_nome: a, ultimo_nome: b, distancia_km: +k.value, jersey: sel.jersey, tamanho_jersey: sel.jersey ? sel.size : null, medalha: true, valor_kz: total(), pagamento_confirmado: false });
+      ? await rpc("entrar_na_fila", { p_dispositivo: ensureDevice(), p_primeiro_nome: a, p_ultimo_nome: b, p_telemovel: w, p_distancia_km: +k.value, p_tamanho_jersey: sel.jersey ? sel.size : null })
+      : { na_fila: true, numero: 1, a_frente: 0, codigo: "YR-TESTE", primeiro_nome: a, ultimo_nome: b, distancia_km: +k.value, jersey: sel.jersey, tamanho_jersey: sel.jersey ? sel.size : null, medalha: true, valor_kz: total(), pagamento_confirmado: false });
     $("card").scrollIntoView({ behavior: "smooth", block: "start" });
   } catch (err) {
     note.className = "note warn";
     if (err.message === "nome_repetido") {
-      note.textContent = `Já existe uma inscrição em nome de ${a} ${b}. Se é a tua, abre-a aqui em baixo com o teu código. Se és outra pessoa com o mesmo nome, junta mais um apelido.`;
-      openRec(true);
-    } else note.textContent = "Não foi possível enviar a inscrição. Verifica a ligação e tenta outra vez.";
+      note.textContent = `Já existe uma inscrição ou um lugar na fila em nome de ${a} ${b}. Se é teu, abre-o em «Já me inscrevi», com o teu código. Se és outra pessoa com o mesmo nome, junta mais um apelido.`;
+    } else note.textContent = "Não foi possível entrar na fila. Verifica a ligação e tenta outra vez.";
   } finally { go.disabled = false; render(); }
 });
 /* --------------------------- abrir uma inscrição já feita --------------------------- */
 const rec = $("rec");
-function openRec(on) { rec.hidden = !on; $("recT").setAttribute("aria-expanded", on); }
-$("recT").addEventListener("click", () => { openRec(rec.hidden); if (!rec.hidden) $("rc").focus(); });
+function tab(open) {
+  $("seg").hidden = false; form.hidden = open; rec.hidden = !open;
+  $("segF").setAttribute("aria-pressed", !open); $("segR").setAttribute("aria-pressed", open);
+}
+$("segF").addEventListener("click", () => tab(false));
+$("segR").addEventListener("click", () => tab(true));
 rec.addEventListener("submit", async e => {
   e.preventDefault();
   const c = $("rc").value.trim().toUpperCase(), n = $("rn").value.trim(), err = $("eRec"), b = $("recG");
@@ -626,25 +644,31 @@ rec.addEventListener("submit", async e => {
       : "Não foi possível abrir a inscrição. Verifica a ligação e tenta outra vez.";
   } finally { b.disabled = false; b.textContent = "Abrir a minha inscrição"; }
 });
-/* --------------------------- a minha inscrição --------------------------- */
+/* --------------------------- a minha inscrição ou o meu lugar na fila --------------------------- */
 let mine = null;
 function showOk(r) {
-  mine = r; const paid = r.pagamento_confirmado;
-  form.hidden = true; rec.hidden = true; $("wait").hidden = true; $("done").classList.add("on");
-  $("okSt").textContent = paid ? "Confirmada" : "Pendente"; $("okSt").classList.toggle("ok", paid);
-  $("okT").textContent = paid ? `Lugar garantido, ${r.primeiro_nome}!` : `Falta o comprovativo, ${r.primeiro_nome}`;
-  $("okS").textContent = (r.ja_existia ? "Este dispositivo já tinha uma inscrição, que é esta. " : "")
-    + (paid ? "A tua inscrição está confirmada. Já recebemos o teu pagamento." : "Guardámos a tua inscrição, mas só é válida depois de pagares e enviares o comprovativo ao Hélquio por WhatsApp.");
-  $("okC").textContent = r.codigo;
+  mine = r; const paid = r.pagamento_confirmado, q = !!r.na_fila, me = q ? "O meu lugar na fila" : "A minha inscrição";
+  $("seg").hidden = form.hidden = rec.hidden = $("wait").hidden = true; $("done").classList.add("on"); $("done").classList.toggle("q", q);
+  document.querySelectorAll(".hd .btn, .hero .btn.gold").forEach(b => { b.textContent = me; }); $("cta").firstChild.textContent = me + " ";
+  $("okSt").textContent = paid ? "Confirmada" : q ? "Na fila de espera" : "Pendente"; $("okSt").classList.toggle("ok", paid); $("okSt").classList.toggle("q", q);
+  $("okT").textContent = paid ? `Lugar garantido, ${r.primeiro_nome}!` : q ? `És o n.º ${r.numero} da fila, ${r.primeiro_nome}`
+    : r.veio_da_fila ? `Surgiu uma vaga para ti, ${r.primeiro_nome}!` : `Falta o comprovativo, ${r.primeiro_nome}`;
+  $("okS").textContent = (r.ja_existia ? q ? "Este dispositivo já estava na fila, com este número. " : "Este dispositivo já tinha uma inscrição, que é esta. " : "")
+    + (paid ? "A tua inscrição está confirmada. Já recebemos o teu pagamento."
+    : q ? (r.a_frente ? `Tens ${r.a_frente} ${r.a_frente === 1 ? "pessoa" : "pessoas"} à tua frente.` : "És a próxima pessoa a ser chamada.") + " Se surgir uma vaga, avisamos-te por WhatsApp. Não pagues nada por agora."
+    : r.veio_da_fila ? "Para ficares com ela, paga e envia o comprovativo ao Hélquio por WhatsApp. Sem isso, a inscrição não é válida."
+    : "Guardámos a tua inscrição, mas só é válida depois de pagares e enviares o comprovativo ao Hélquio por WhatsApp.");
+  $("okTp").textContent = q ? "FILA DE ESPERA" : "RUNNING"; $("okC").textContent = q ? `N.º ${r.numero}` : r.codigo;
+  $("okD").textContent = q ? `Código ${r.codigo}` : "23 Jan 2027 · Porto de Luanda";
   $("okN").textContent = `${r.primeiro_nome} ${r.ultimo_nome}`;
   $("okK").textContent = MOD[r.distancia_km];
-  $("okKit").textContent = "Inscrição + dorsal" + (r.medalha ? " + medalha" : "") + (r.jersey ? ` + Jersey ${r.tamanho_jersey}` : "");
-  $("pay").hidden = paid;
+  $("okKit").textContent = (q ? "Se tiveres vaga: " : "") + "Inscrição + dorsal" + (r.medalha ? " + medalha" : "") + (r.jersey ? ` + Jersey ${r.tamanho_jersey}` : "") + (q ? `, ${kz(r.valor_kz)}` : "");
+  $("pay").hidden = paid || q;
   $("payV").textContent = kz(r.valor_kz); $("refC").textContent = r.codigo;
   $("waBtn").href = "https://wa.me/244933337329?text=" + encodeURIComponent(`Olá Hélquio! Envio o comprovativo do pagamento da inscrição ${r.codigo} (${r.primeiro_nome} ${r.ultimo_nome}) na corrida do 1.º aniversário Banco YETU Running: ${kz(r.valor_kz)}.`);
   $("tam").hidden = !r.jersey; $("tmG").disabled = true;
   document.querySelectorAll("input[name=tm]").forEach(i => { i.checked = i.value === r.tamanho_jersey; });
-  $("okNote").textContent = live ? "Guarda o teu código. Com ele e o teu último nome, abres esta inscrição noutro dispositivo." : "Pré-visualização: esta inscrição não foi gravada.";
+  $("okNote").textContent = live ? "Guarda o teu código. Com ele e o teu último nome, abres esta página noutro dispositivo." : "Pré-visualização: esta inscrição não foi gravada.";
   runner = r.primeiro_nome;
 }
 document.querySelectorAll("input[name=tm]").forEach(i => i.addEventListener("change", () => { $("tmG").disabled = i.value === mine.tamanho_jersey; $("tmM").textContent = ""; }));
@@ -659,15 +683,18 @@ $("tmG").addEventListener("click", async () => {
 });
 // quem volta ao site neste dispositivo vê logo a sua inscrição
 if (live && device) {
-  rec.hidden = true; $("wait").hidden = false;
+  $("seg").hidden = form.hidden = true; $("wait").hidden = false;
   rpc("minha_inscricao", { p_dispositivo: device })
-    .then(r => { if (r) showOk(r); else { $("wait").hidden = true; rec.hidden = false; } })
-    .catch(() => { $("wait").hidden = true; rec.hidden = false; $("eRec").textContent = "Não foi possível abrir a tua inscrição. Verifica a ligação e actualiza a página."; });
+    .then(r => { $("wait").hidden = true; if (r) showOk(r); else tab(false); })
+    .catch(() => { $("wait").hidden = true; tab(true); $("eRec").textContent = "Não foi possível abrir a tua inscrição. Verifica a ligação e actualiza a página."; });
 }
-// enquanto está pendente, volta a ver o estado: a confirmação da equipa aparece sozinha
+// enquanto não está confirmada, volta a ver o estado: a vaga e a confirmação da equipa aparecem sozinhas
 async function recheck() {
   if (!live || !device || !mine || mine.pagamento_confirmado || document.hidden) return;
-  try { const r = await rpc("minha_inscricao", { p_dispositivo: device }); if (r && r.pagamento_confirmado) showOk(r); } catch (e) { }
+  try {
+    const r = await rpc("minha_inscricao", { p_dispositivo: device });
+    if (r && (r.pagamento_confirmado || !!r.na_fila !== !!mine.na_fila || r.a_frente !== mine.a_frente)) showOk(r);
+  } catch (e) { }
 }
 document.addEventListener("visibilitychange", recheck);
 setInterval(recheck, 60000);
